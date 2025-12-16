@@ -8,3 +8,8 @@ build/
 local.properties
 .idea/
 *.iml
+.gradle/
+build/
+local.properties
+.idea/
+*.iml
